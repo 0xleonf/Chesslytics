@@ -1,0 +1,22 @@
+{
+  "name": "@chess-coach/chess-core",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "tsx test/pgn.test.ts && tsx test/stockfish.test.ts && tsx test/store-analysis.test.ts"
+  },
+  "dependencies": {
+    "chess.js": "^1.4.0",
+    "pinia": "^3.0.3",
+    "stockfish": "19.0.2",
+    "vue": "^3.5.16"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
